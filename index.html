@@ -1,0 +1,12 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RustScope — Поиск серверов Rust</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="catalog-ui.css">
+<header><div class="wrap"><strong><svg width="35" height="36" viewBox="0 0 36 36"><path fill="#ff603c" d="M1 33 11 3h18l6 8-7 11 4 11H21l-4-15h7l3-6h-9l-7 21Z"/></svg>RUST<span>SCOPE</span></strong>
+<nav><button class="on" data-icon="server">Серверы</button><button data-icon="cal">Вайпы</button><button data-icon="star">Избранное</button></nav>
+<button id="sources" data-icon="layers">Источники</button></div></header>
+<main class="wrap"><section class="hero"><small><i></i><span id="live">Загрузка данных</span></small>
+<h1>Серверы <em>Rust</em></h1><div id="stats"></div></section>
+<div class="layout"><aside><div class="bar"><b data-icon="filter">Фильтры</b><button id="reset">Сбросить</button></div>
+<div id="filters"></div><label>Онлайн</label><div class="pair"><input id="min" type="number" min="0" placeholder="От"><input id="max" type="number" min="0" placeholder="До"></div>
+<label>Источник</label><select id="origin"></select><label class="check"><input type="checkbox" id="free">Есть свободные места</label><label class="check"><input type="checkbox" id="pop">Скрыть пустые</label></aside>
+<article><div class="tools"><div class="search"><span data-icon="search"></span><input id="query" type="search" placeholder="Поиск по названию или IP" aria-label="Поиск"><kbd>/</kbd></div><select id="sort" aria-label="Сортировка"><option value="popular">Больше игроков ↓</option><option value="low">Меньше игроков ↑</option><option value="wipe">Ближайший вайп</option><option value="slots">Свободные места</option><option value="name">По названию</option></select></div>
+<div id="selection" aria-label="Выбранные фильтры"></div><div id="calendar"></div><details id="compare" hidden><summary></summary><div></div></details><div class="head grid"><span id="count">СЕРВЕР</span><button id="sort-online" type="button" aria-label="Сортировать по онлайну">ОНЛАЙН <span id="sort-direction" aria-hidden="true">↓</span></button><span>СЛЕД. ВАЙП</span></div><div id="list"></div><button id="more" hidden>Показать ещё</button></article></div></main>
+<dialog><button id="close" aria-label="Закрыть">×</button><div id="content"></div></dialog><div id="toast" hidden></div><script src="app.js"></script></html>

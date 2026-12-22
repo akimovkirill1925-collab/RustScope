@@ -1,0 +1,11 @@
+__pycache__/
+.ruff_cache/
+catalog/
+data.json
+data.tmp
+*.log
+.env
+.env.*
+*.zip
+
+.telegram-state.*
