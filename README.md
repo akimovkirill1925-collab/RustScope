@@ -1,6 +1,6 @@
 # RustScope
 
-A local server browser for the game Rust. Find a low-population solo world, check the next estimated wipe, or compare recent player counts before joining. The interface is currently in Russian.
+A local server browser for the game Rust. Find a low-population solo world, check the next estimated wipe, or compare recent player counts before joining. The interface supports English and Russian. Switch with **EN / RU** in the header. Your choice stays in this browser. Server names are shown as published by their owners.
 
 ## Try it offline
 
@@ -12,7 +12,11 @@ python server.py --open
 
 On Windows, double-click **Demo.cmd**. On Linux or macOS you may need python3. Open http://127.0.0.1:8766/ if the browser does not start. Stop with Ctrl+C. Use --port 8800 if the default port is busy.
 
-The demo contains six fictional servers. Search for **Harbor**, click the name to inspect twelve samples, then click the star and switch to **Избранное**. Demo connections are disabled.
+The demo contains six fictional servers. Search for **Harbor**, click the name to inspect twelve samples, then click the star and switch to **Favorites** (Избранное). Demo connections are disabled.
+
+## Finding a server
+
+Combine **Wipes today**, **Free slots** and **With players** above the list. Use the filters panel for a specific team size or rate. Press **/** to search. On small screens tap **Filters** to expand the panel. Switching languages keeps the current search and filters.
 
 ## Live directories
 
@@ -32,6 +36,8 @@ Review the source list in server.py and the directories’ terms before enabling
 Directory layouts change. Some adapters may return no results. Failed sources can show cached listings up to 24 hours old. Check the timestamp before joining. Player counts come from the first matching source. Wipes and labels are estimates. Name-based matches can combine distinct servers.
 
 ## Быстрый старт
+
+Выбирай язык кнопкой **EN / RU**. Быстрые фильтры над списком можно сочетать. На телефоне нажми **Фильтры**, чтобы раскрыть дополнительные настройки.
 
 Запусти **Demo.cmd** или выполни `python server.py --open`. В деморежиме работают поиск, фильтры, избранное и календарь. Нажми на название сервера, чтобы посмотреть график онлайна. Для остановки нажми Ctrl+C в терминале.
 
@@ -53,7 +59,7 @@ Next priorities are English UI strings, adapter fixtures for each source and opt
 
 ## Compare favorites and receive Telegram alerts
 
-Star at least two servers, open Избранное and expand Сравнить серверы. The table follows the active filters and shows the first six results in the current sort order.
+Star at least two servers, open Favorites and expand Compare servers. The table follows the active filters and shows the first six results in the current sort order.
 
 Telegram delivery is optional and disabled by default. Only live mode sends alerts. Set RUSTSCOPE_TG_TOKEN, RUSTSCOPE_TG_CHAT and RUSTSCOPE_WATCH in the process environment. Watch up to 20 comma-separated host:port addresses. The watch list is independent of browser favorites. Messages contain addresses and event details. No inbound bot endpoint is required.
 

@@ -102,3 +102,47 @@ progress { width: 82px; height: 4px; margin-top: 6px; }
 #compare table { width:100%; border-collapse:collapse; text-align:left }
 #compare th,#compare td { min-width:130px; padding:12px; border-top:1px solid var(--line); overflow-wrap:anywhere }
 #compare tbody th { color:var(--muted) }
+
+/* Bilingual controls and compact server finder */
+header .wrap { gap: clamp(8px,2vw,28px) }
+#language { justify-content:center; min-width:42px; height:36px; border:1px solid #44494d; border-radius:8px; color:#ffd0b6; font-weight:700; font-size:12px }
+#language:hover,.quick button:hover { border-color:var(--accent); color:#ffb48c }
+.quick { display:flex; flex-wrap:wrap; gap:7px; margin:14px 0 5px }
+.quick button { font-size:12px; line-height:1.2; padding:8px 11px; border:1px solid #383d40; background:#1b1e21; border-radius:20px; color:#ced2d6 }
+.quick button:not(#clear)::before { content:""; height:6px; width:6px; background:#787f85; border-radius:50% }
+.quick button[aria-pressed=true] { border-color:#dd8054; background:#442d23; color:#ffd3bd }
+.quick button[aria-pressed=true]::before { background:var(--accent) !important }
+#clear { margin-left:auto; background:none; border-color:transparent; color:var(--accent) }
+.search:focus-within { outline:2px solid var(--accent); outline-offset:2px }
+.hero { border:1px solid #49372e; overflow:hidden }
+#stats { font-variant-numeric:tabular-nums }
+.row:focus-within { border-color:var(--accent) }
+#more { width:100%; min-height:44px }
+#compare table { font-variant-numeric:tabular-nums }
+#compare th:first-child { position:sticky; left:0; background:#1a1d20; min-width:105px }
+@media(max-width:870px){
+  nav {gap:8px}
+  .chips.type { flex-wrap:wrap }
+  #sources {padding:7px}
+}
+@media(max-width:620px){
+  .quick { gap:5px; margin:10px 0 }
+  .quick button { font-size:11px; padding:8px; min-height:34px }
+  .quick button:not(#clear)::before { display:none }
+  .search {min-width:0;flex:1}
+  .search input {min-width:0}
+  .tools select {width:35%;min-width:0}
+  header .wrap {gap:6px}
+  .hero {padding:18px 14px}
+  #stats {line-height:1.6}
+  .head.grid {padding:8px 4px}
+  .chips button {min-height:36px}
+  #sources svg {display:none}
+  .actions button,.actions a {min-height:38px}
+  nav button {font-size:12px; gap:4px}
+}
+@media(max-width:380px){
+  strong svg {width:23px;margin-right:4px}
+  nav button svg {display:none}
+  #language {min-width:34px}
+}
